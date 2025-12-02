@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2025/11/28 15:22:39 (IST)</CreatedDate>
+  <ModifiedDate>2025/11/28 15:22:41 (IST)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.22.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.22.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>case1_20251128_152239</Name>
+    <DisplayName>case1</DisplayName>
+    <Number>1</Number>
+    <Examiner>lekha</Examiner>
+    <ExaminerPhone>9840484705</ExaminerPhone>
+    <ExaminerEmail>abc@gmail.com</ExaminerEmail>
+    <CaseNotes>case1</CaseNotes>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>
